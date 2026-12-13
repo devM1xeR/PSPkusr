@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../AgarioClient/AgarioClient.csproj" />
+  <Project Path="../AgarioServer.Tests/AgarioServer.Tests.csproj" Id="3f38f4b9-fde0-4e86-bd1f-47acc52569a5" />
+  <Project Path="AgarioServer.csproj" />
+</Solution>
